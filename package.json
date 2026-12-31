@@ -1,0 +1,1 @@
+{"description":"Signups lie. Cohort activation, Kaplan-Meier retention, mix-shift decomposition, experiment power. Fictional seeded data.","name":"activation-retention-command-center","private":true,"scripts":{"generate":"python3 generate_data.py","test":"node --test tests/analytics.test.mjs","verify":"python3 verify.py"},"type":"module"}

@@ -1,0 +1,42 @@
+{
+ "seed": 20261228,
+ "fictional": true,
+ "total_signups": 16849,
+ "activation_rate": 0.4556,
+ "habit_rate": 0.2667,
+ "paid_rate": 0.0853,
+ "signup_growth_last4_vs_prior4": 0.162,
+ "d7": 0.8513,
+ "d30": 0.5623,
+ "leaking_cohort": "W11",
+ "forecast": {
+  "current_mrr": 1839787,
+  "weekly_new_paid_value": 178305,
+  "weekly_churn": 0.0885,
+  "flat": [
+   1855352,
+   1869541,
+   1882475,
+   1894264,
+   1905011,
+   1914807
+  ],
+  "fixed": [
+   1880315,
+   1917258,
+   1950934,
+   1981630,
+   2009612,
+   2035118
+  ],
+  "revenue_at_risk_6w": 120311,
+  "cumulative_gap_6w": 453417
+ },
+ "mix_shift": {
+  "act_first6": 0.4822,
+  "act_last6": 0.4338,
+  "delta": -0.0484,
+  "within_effect": -0.0029,
+  "mix_effect": -0.0455
+ }
+}
