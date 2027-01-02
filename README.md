@@ -4,6 +4,7 @@
 
 **Live demo:** https://suryakushal-ganti.github.io/activation-retention-command-center/
 **Repo:** https://github.com/suryakushal-ganti/activation-retention-command-center
+**Portfolio:** https://suryakushal.com
 
 **Signups up 16%. Activation down 4.8 points. Revenue leaks in 6 weeks — here is the
 cohort that proves it, and the fix worth ₹4.53 lakh cumulatively over 6 weeks.**
